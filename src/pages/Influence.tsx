@@ -50,7 +50,7 @@ const Influence = () => {
             
             <div className="flex items-center justify-center gap-4 animate-fade-in-up" style={{ animationDelay: "0.3s" }}>
               <Button asChild variant="gold" size="lg">
-                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+                <a href="https://www.instagram.com/zaara_officialpage/" target="_blank" rel="noopener noreferrer">
                   <Instagram className="w-5 h-5 mr-2" />
                   Follow on Instagram
                 </a>
